@@ -442,8 +442,6 @@ else
             FUSEURL="https://archives.fedoraproject.org/pub/archive/epel/$EL/$ARCH/Packages"
             FUSESUBDIR=true
         fi
-    elif [ "$EL" -eq 9 ]; then
-        FUSEURL="https://repo.almalinux.org/almalinux/$EL/AppStream/$ARCH/os/Packages"
     else
         FUSEURL="https://repo.almalinux.org/almalinux/$EL/BaseOS/$ARCH/os/Packages"
     fi
