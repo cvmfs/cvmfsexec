@@ -154,8 +154,8 @@ if [ -z "$MACHTYPE" ]; then
             exit 2
         fi
         case "$VERS" in
-            22|24) DISTRO=rhel; VERS=9;;
-            *)  echo "ubuntu$VERS not supported, only 22 & 24 are" >&2
+            22|24|26) DISTRO=rhel; VERS=9;;
+            *)  echo "ubuntu$VERS not supported, only 22, 24, and 26 are" >&2
                 exit 2;;
         esac
     fi

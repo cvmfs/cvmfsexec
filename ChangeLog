@@ -1,3 +1,5 @@
+- Add support for Ubuntu 26.04.
+
 cvmfsexec-4.55 - 2 December 2026
 - Switch the source of fuse3-libs on EL9 from AppStream to BaseOS.
 
