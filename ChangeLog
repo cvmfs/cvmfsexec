@@ -1,3 +1,6 @@
+cvmfsexec-4.55 - 2 December 2026
+- Switch the source of fuse3-libs on EL9 from AppStream to BaseOS.
+
 cvmfsexec-4.54 - 23 September 2026
 - Change the "readlink -f" in the underlay implementation to just
   "readlink" to avoid problems with symlinks that point to something

@@ -244,7 +244,7 @@ case $1 in
         BASEURL="https://repo.opensciencegrid.org/osg/$OSGDIST/el$EL/release/x86_64/Packages/c"
         BASELIST="$(get_cvmfs_pkg_list $BASEURL)"
         if [ "$DISTRO" = suse ]; then
-            # The suse16 build has only cvmfs-2.14.1
+            # The suse16 build has only >= cvmfs-2.14.1
             # The config repo still comes from 25-main though
             OSGCVMFSDIST=25-upcoming
             CVMFS_BASEURL="https://repo.opensciencegrid.org/osg/$OSGCVMFSDIST/el$EL/release/x86_64/Packages/c"
